@@ -1,0 +1,159 @@
+.leave-form {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.leave-form input,
+.leave-form select {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.btn-create {
+  background: #2c3e50;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-create:hover {
+  background: #1a242f;
+}
+
+.leaves-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.leave-card {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.leave-card .actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.leave-card button {
+  border: none;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.leave-card button:first-child {
+  background: #27ae60;
+  color: white;
+}
+
+.leave-card button:last-child {
+  background: #c0392b;
+  color: white;
+}
+
+.leave-calendar {
+  margin-top: 2rem;
+  padding: 1rem;
+  border-top: 2px solid #ddd;
+  background: #f8f8f8;
+}
+
+.leave-calendar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.leave-form {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.leave-form input,
+.leave-form select {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.btn-create {
+  background: #2c3e50;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-create:hover {
+  background: #1a242f;
+}
+
+.leaves-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.leave-card {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.leave-card .actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.leave-card button {
+  border: none;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.leave-card button:first-child {
+  background: #27ae60;
+  color: white;
+}
+
+.leave-card button:last-child {
+  background: #c0392b;
+  color: white;
+}
+
+.leave-calendar {
+  margin-top: 2rem;
+  padding: 1rem;
+  border-top: 2px solid #ddd;
+  background: #f8f8f8;
+}
+
+.leave-calendar ul {
+  list-style: none;
+  padding: 0;
+}
+
+@media (max-width: 768px) {
+  .leave-form {
+    flex-direction: column;
+  }
+
+  .leaves-list {
+    grid-template-columns: 1fr;
+  }
+}
